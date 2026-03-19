@@ -1,0 +1,870 @@
+// Soal 1: Bloom - Mengingat (C1)
+::Q1:: Manakah dari berikut ini yang memberikan otoritas keseluruhan bagi auditor untuk melaksanakan audit sistem informasi? {
+    ~A. Rencana audit tahunan
+    ~B. Surat penugasan (engagement letter)
+    =C. Piagam audit (audit charter)
+    ~D. Persetujuan dari manajemen operasional
+    #### Feedback: Sesuai dengan materi CISA, piagam audit (audit charter) adalah dokumen yang menetapkan tanggung jawab, otoritas, dan akuntabilitas fungsi audit. [cite: 179, 242, 392]
+}
+
+// Soal 2: Bloom - Memahami (C2)
+::Q2:: Apa keuntungan utama dari pelaksanaan Control Self-Assessment (CSA)? {
+    =A. Memperkuat kepemilikan manajemen atas pengendalian internal
+    ~B. Menggantikan peran auditor internal sepenuhnya
+    ~C. Mengurangi biaya audit secara signifikan
+    ~D. Meningkatkan deteksi kecurangan oleh staf operasional
+    #### Feedback: Tujuan utama CSA adalah agar manajer bisnis menjadi lebih sadar akan pentingnya pengendalian internal dan tanggung jawab mereka dalam tata kelola. [cite: 183, 245, 508]
+}
+
+// Soal 3: Bloom - Menerapkan (C3)
+::Q3:: Seorang auditor IS sedang mengembangkan program audit berbasis risiko. Fokus utama auditor tersebut SEHARUSNYA adalah pada... {
+    =A. Proses bisnis
+    ~B. Pengendalian administratif
+    ~C. Strategi bisnis
+    ~D. Pengendalian lingkungan
+    #### Feedback: Dalam pendekatan audit berbasis risiko, auditor harus memahami proses bisnis untuk mengidentifikasi dan mengkategorikan risiko yang berdampak pada kelangsungan bisnis. [cite: 189, 251, 253]
+}
+
+// Soal 4: Bloom - Menganalisis (C4)
+::Q4:: Risiko inheren (inherent risk) dalam audit sistem informasi paling tepat didefinisikan sebagai... {
+    ~A. Risiko bahwa kesalahan material tidak akan terdeteksi oleh prosedur audit
+    ~B. Risiko bahwa pengendalian internal gagal mencegah kesalahan material
+    =C. Tingkat risiko atau paparan tanpa mempertimbangkan tindakan pengendalian manajemen
+    ~D. Risiko bahwa sampel audit tidak mewakili karakteristik populasi
+    #### Feedback: Risiko inheren adalah paparan risiko yang ada sebelum mempertimbangkan tindakan atau kontrol yang diambil oleh manajemen. [cite: 195, 261, 710]
+}
+
+// Soal 5: Bloom - Menerapkan (C3)
+::Q5:: Saat mereview kontrol aplikasi, auditor menemukan kelemahan pada perangkat lunak sistem yang dapat berdampak material. Apa tindakan terbaik auditor? {
+    ~A. Mengabaikan karena perangkat lunak sistem di luar ruang lingkup audit
+    ~B. Melakukan review mendalam segera meskipun menghambat jadwal
+    ~C. Mengeluarkan pernyataan disclaimer dalam laporan audit
+    =D. Mereview kontrol sistem terkait dan merekomendasikan review terpisah yang mendalam
+    #### Feedback: Auditor tidak boleh mengabaikan temuan penting di luar lingkup, namun harus tetap mengikuti prosedur dengan merekomendasikan review lebih lanjut oleh ahli yang kompeten. [cite: 202, 269]
+}
+
+// Soal 6: Bloom - Memahami (C2)
+::Q6:: Mengapa proses perencanaan audit perlu ditinjau kembali secara berkala? {
+    ~A. Untuk menentukan standar audit IS yang berlaku
+    =B. Untuk mempertimbangkan perubahan pada lingkungan risiko
+    ~C. Untuk mendokumentasikan mandat piagam audit
+    ~D. Untuk mengurangi jumlah staf auditor yang dibutuhkan
+    #### Feedback: Perencanaan audit harus dinamis karena perubahan teknologi, proses bisnis, dan lingkungan risiko dapat mempengaruhi prioritas audit. [cite: 206, 271, 597]
+}
+
+// Soal 7: Bloom - Memahami (C2)
+::Q7:: Dalam hirarki dokumen standar ISACA, manakah yang bersifat MANDATORI? {
+    =A. Standards (Standar)
+    ~B. Guidelines (Pedoman)
+    ~C. Tools and Techniques (Alat dan Teknik)
+    ~D. White Papers
+    #### Feedback: Standards mendefinisikan persyaratan wajib untuk audit IS dan pelaporan. Guidelines hanya memberikan panduan aplikasi, dan Tools memberikan contoh proses. [cite: 342, 348, 351]
+}
+
+// Soal 8: Bloom - Mengingat (C1)
+::Q8:: Langkah paling kritis dalam merencanakan audit sistem informasi adalah... {
+    ~A. Review temuan audit sebelumnya
+    ~B. Mendapatkan persetujuan anggaran dari manajemen
+    ~C. Review kebijakan keamanan informasi
+    =D. Melakukan penilaian risiko (risk assessment)
+    #### Feedback: Penilaian risiko adalah langkah paling kritis karena menentukan area mana yang memiliki risiko tinggi dan harus diprioritaskan dalam audit. [cite: 218, 287, 288]
+}
+
+// Soal 9: Bloom - Menerapkan (C3)
+::Q9:: Penggunaan media backup harian yang disimpan di lokasi luar (offsite) untuk memulihkan file jika terjadi gangguan adalah contoh dari... {
+    ~A. Preventive control
+    ~B. Detective control
+    =C. Corrective control
+    ~D. Management control
+    #### Feedback: Media backup adalah kontrol korektif karena membantu memperbaiki atau meminimalkan dampak masalah setelah terjadi gangguan dengan memulihkan data. [cite: 230, 299, 300]
+}
+
+// Soal 10: Bloom - Memahami (C2)
+::Q10:: Perbedaan utama antara Information Systems (IS) dan Information Technology (IT) menurut manual CISA adalah... {
+    ~A. IS hanya berfokus pada perangkat lunak, IT pada perangkat keras
+    =B. IS mencakup komponen manusia dan proses selain komponen IT
+    ~C. IT lebih luas cakupannya daripada IS
+    ~D. Tidak ada perbedaan, keduanya bisa digunakan secara bergantian
+    #### Feedback: IS didefinisikan sebagai kombinasi aktivitas strategis, manajerial, dan operasional yang melibatkan IT, manusia, dan proses. [cite: 333, 334]
+}
+
+// Soal 11: Bloom - Memahami (C2)
+::Q11:: Manakah dari berikut ini yang merupakan karakteristik utama dari audit terintegrasi (integrated audit)? {
+    ~A. Hanya dilakukan oleh auditor eksternal
+    =B. Menggabungkan langkah audit finansial dan operasional untuk menilai risiko kunci
+    ~C. Berfokus sepenuhnya pada kepatuhan terhadap hukum internasional
+    ~D. Menghilangkan kebutuhan akan auditor spesialis IS
+    #### Feedback: Audit terintegrasi menggabungkan berbagai disiplin audit (finansial, operasional, IS) untuk menilai pengendalian internal secara komprehensif. [cite: 470, 547, 562]
+}
+
+// Soal 12: Bloom - Mengingat (C1)
+::Q12:: Kode Etik Profesional ISACA mengharuskan pemegang sertifikasi untuk... {
+    ~A. Mengutamakan kepentingan perusahaan di atas hukum
+    ~B. Menyimpan informasi rahasia meskipun diminta oleh otoritas hukum
+    =C. Melakukan tugas dengan objektivitas, ketelitian, dan perhatian profesional
+    ~D. Melakukan semua tugas tanpa bantuan ahli eksternal
+    #### Feedback: Pasal kedua Kode Etik ISACA mewajibkan objektivitas, ketelitian (due diligence), dan profesional care sesuai standar. [cite: 371]
+}
+
+// Soal 13: Bloom - Memahami (C2)
+::Q13:: Jika auditor IS menyadari adanya kekurangan keterampilan teknis dalam tim untuk mengaudit area spesifik, tindakan yang paling sesuai menurut standar adalah... {
+    ~A. Melanjutkan audit dengan pengetahuan yang ada
+    ~B. Mengandalkan sepenuhnya pada pernyataan manajemen
+    =C. Menggunakan jasa ahli eksternal (subject matter experts)
+    ~D. Menunda audit hingga tahun depan
+    #### Feedback: Auditor harus memiliki kompetensi teknis; jika tidak tersedia secara internal, disarankan menggunakan ahli eksternal dengan tetap memantau kerja mereka. [cite: 428, 432]
+}
+
+// Soal 14: Bloom - Menganalisis (C4)
+::Q14:: Manakah dari faktor berikut yang paling mempengaruhi tingkat risiko deteksi (detection risk)? {
+    ~A. Sifat bisnis organisasi
+    ~B. Kompleksitas sistem operasi yang digunakan
+    =C. Efektivitas prosedur pengujian audit dan sampling
+    ~D. Kurangnya kontrol akses fisik
+    #### Feedback: Risiko deteksi terkait langsung dengan kegagalan auditor dalam mendeteksi kesalahan melalui pengujian substantif. [cite: 259, 715]
+}
+
+// Soal 15: Bloom - Memahami (C2)
+::Q15:: Hubungan antara materialitas dan tingkat risiko audit yang dapat diterima adalah... {
+    ~A. Searah (keduanya meningkat bersamaan)
+    =B. Terbalik (materialitas tinggi, risiko audit yang diterima rendah)
+    ~C. Tidak ada hubungan sama sekali
+    ~D. Keduanya selalu bernilai sama
+    #### Feedback: Terdapat hubungan terbalik antara materialitas dan tingkat risiko audit yang dapat diterima. Semakin tinggi tingkat materialitas, semakin rendah risiko audit yang bisa diterima. [cite: 725]
+}
+
+// Soal 16: Bloom - Mengingat (C1)
+::Q16:: Kontrol yang dirancang untuk memberikan peringatan tanpa menghambat atau mencegah tindakan yang meragukan disebut... {
+    ~A. Preventive control
+    =B. Detective control
+    ~C. Corrective control
+    ~D. Deterrent control
+    #### Feedback: Kontrol detektif memberikan peringatan adanya pelanggaran atau percobaan pelanggaran tanpa menghentikan tindakan tersebut. [cite: 890, 894]
+}
+
+// Soal 17: Bloom - Menerapkan (C3)
+::Q17:: Contoh dari kontrol kompensasi (compensating control) adalah... {
+    ~A. Memasang firewall pada perimeter jaringan
+    =B. Menempatkan sistem yang tidak aman pada segmen jaringan terisolasi
+    ~C. Melakukan backup data setiap malam
+    ~D. Memberikan pelatihan kesadaran keamanan bagi karyawan
+    #### Feedback: Kontrol kompensasi digunakan untuk menutupi kelemahan di mana kontrol standar tidak bisa diterapkan karena kendala teknis atau bisnis. [cite: 890, 963, 967]
+}
+
+// Soal 18: Bloom - Memahami (C2)
+::Q18:: Apa perbedaan utama antara audit kepatuhan (compliance testing) dan pengujian substantif (substantive testing)? {
+    ~A. Kepatuhan menguji angka, substantif menguji kebijakan
+    =B. Kepatuhan menguji apakah kontrol diterapkan, substantif menguji validitas transaksi
+    ~C. Kepatuhan dilakukan di akhir audit, substantif di awal
+    ~D. Tidak ada perbedaan nyata antara keduanya
+    #### Feedback: Compliance testing menguji ketaatan pada prosedur kontrol, sedangkan substantive testing menguji integritas dan validitas data/transaksi. [cite: 1206, 1207, 1213]
+}
+
+// Soal 19: Bloom - Menganalisis (C4)
+::Q19:: Dalam sampling atribut (attribute sampling), apa yang ingin ditentukan oleh auditor? {
+    =A. Tingkat kejadian (rate of occurrence) dari suatu kualitas tertentu
+    ~B. Nilai moneter dari kesalahan dalam populasi
+    ~C. Penyimpangan standar dari rata-rata sampel
+    ~D. Estimasi perbedaan antara nilai buku dan nilai audit
+    #### Feedback: Sampling atribut biasanya digunakan dalam pengujian kepatuhan untuk menjawab pertanyaan "Berapa banyak?" terkait keberadaan suatu atribut. [cite: 1257, 1259, 1260]
+}
+
+// Soal 20: Bloom - Memahami (C2)
+::Q20:: Teknik sampling yang paling tepat digunakan ketika auditor ingin menemukan setidaknya satu contoh kecurangan adalah... {
+    ~A. Stratified sampling
+    ~B. Stop-or-go sampling
+    =C. Discovery sampling
+    ~D. Variable sampling
+    #### Feedback: Discovery sampling digunakan saat tujuan audit adalah mencari (menemukan) fraud atau penyimpangan serius lainnya. [cite: 1266]
+}
+
+// Soal 21: Bloom - Menganalisis (C4)
+::Q21:: Risiko yang muncul karena kesimpulan auditor mungkin berbeda jika seluruh populasi diperiksa disebut... {
+    =A. Sampling risk
+    ~B. Control risk
+    ~C. Inherent risk
+    ~D. Business risk
+    #### Feedback: Sampling risk adalah kemungkinan bahwa sampel tidak mencerminkan karakteristik seluruh populasi secara akurat. [cite: 732, 1251, 1290]
+}
+
+// Soal 22: Bloom - Memahami (C2)
+::Q22:: Manakah dari jenis bukti audit berikut yang dianggap PALING andal? {
+    ~A. Catatan hasil wawancara dengan staf operasional
+    ~B. Kebijakan internal yang ditandatangani manajemen
+    =C. Bukti yang diperoleh langsung dari sumber eksternal yang independen
+    ~D. Hasil observasi internal yang dilakukan sekali
+    #### Feedback: Bukti dari sumber luar (eksternal) umumnya lebih andal daripada bukti dari dalam organisasi. [cite: 1313]
+}
+
+// Soal 23: Bloom - Memahami (C2)
+::Q23:: Penggunaan Computer-Assisted Audit Techniques (CAATs) sangat penting ketika... {
+    ~A. Auditor memiliki waktu yang sangat terbatas
+    ~B. Manajemen menolak memberikan akses ke data
+    =C. Lingkungan sistem memiliki struktur data yang kompleks dan volume tinggi
+    ~D. Audit hanya berfokus pada kontrol administratif manual
+    #### Feedback: CAATs memungkinkan auditor mengumpulkan bukti yang hampir mustahil dikumpulkan secara manual pada sistem dengan volume data besar dan kompleks. [cite: 1432, 1434]
+}
+
+// Soal 24: Bloom - Mengingat (C1)
+::Q24:: Apa karakteristik utama dari "Continuous Auditing"? {
+    ~A. Dilakukan setiap akhir tahun fiskal
+    =B. Jeda waktu yang sangat singkat antara kejadian fakta dan pelaporan audit
+    ~C. Menggantikan seluruh peran manajemen dalam monitoring
+    ~D. Hanya berfokus pada keamanan fisik pusat data
+    #### Feedback: Continuous auditing memungkinkan auditor melakukan pengujian dan pelaporan secara real-time atau mendekati real-time. [cite: 1492, 1494]
+}
+
+// Soal 25: Bloom - Menerapkan (C3)
+::Q25:: Teknik audit berkelanjutan yang menggunakan entitas fiktif dalam file produksi untuk memproses transaksi uji bersamaan dengan transaksi asli disebut... {
+    ~A. Snapshots
+    ~B. Audit Hooks
+    =C. Integrated Test Facility (ITF)
+    ~D. Continuous and Intermittent Simulation (CIS)
+    #### Feedback: ITF melibatkan pembuatan entitas dummy (seperti akun fiktif) untuk menguji kebenaran pemrosesan sistem secara langsung. [cite: 1530, 1531]
+}
+// Soal 26: Bloom - Mengingat (C1)
+::Q26:: Manakah dari berikut ini yang merupakan tujuan utama dari kertas kerja audit (audit work papers)? {
+    ~A. Sebagai pengganti laporan audit final
+    ~B. Untuk memberikan instruksi kepada auditee tentang cara bekerja
+    =C. Sebagai jembatan antara tujuan audit dan laporan akhir yang mendukung temuan
+    ~D. Untuk menyimpan data pribadi karyawan yang tidak relevan dengan audit
+    #### Feedback: Kertas kerja audit berfungsi sebagai bukti pendukung atas pekerjaan yang dilakukan dan menjadi dasar bagi kesimpulan dalam laporan audit[cite: 1137, 1787].
+}
+
+// Soal 27: Bloom - Memahami (C2)
+::Q27:: Dalam fase pelaksanaan audit, apa perbedaan utama antara "Audit Objective" dan "Control Objective"? {
+    =A. Audit objective fokus pada tujuan audit, sedangkan control objective fokus pada bagaimana kontrol internal seharusnya berfungsi
+    ~B. Keduanya memiliki arti yang sama dan dapat digunakan bergantian
+    ~C. Audit objective dibuat oleh manajemen, control objective dibuat oleh auditor
+    ~D. Control objective hanya berlaku untuk audit finansial
+    #### Feedback: Audit objective adalah gol spesifik yang harus dicapai oleh audit, sementara control objective merujuk pada fungsi kontrol internal itu sendiri[cite: 1031, 1032].
+}
+
+// Soal 28: Bloom - Menerapkan (C3)
+::Q28:: Saat melakukan observasi, auditor IS menyadari bahwa karyawan mengubah perilaku kerja mereka karena merasa diawasi. Hal ini disebut sebagai... {
+    ~A. Efisiensi operasional
+    ~B. Objektivitas bukti
+    =C. Drawback (kelemahan) observasi
+    ~D. Reperformance
+    #### Feedback: Salah satu kelemahan observasi adalah potensi gangguan terhadap lingkungan yang diamati, di mana personel mungkin mengubah perilaku biasa mereka saat merasa diawasi[cite: 1398].
+}
+
+// Soal 29: Bloom - Memahami (C2)
+::Q29:: Konsep "Agile Auditing" dalam audit sistem informasi menekankan pada... {
+    ~A. Dokumentasi yang sangat tebal dan kaku sebelum pengujian
+    =B. Iterasi yang cepat, kolaborasi pelanggan, dan respon terhadap perubahan
+    ~C. Pemisahan waktu yang ketat antara perencanaan dan pekerjaan lapangan
+    ~D. Penggunaan Waterfall model yang linear
+    #### Feedback: Agile auditing mengadaptasi metodologi Agile dari pengembangan software, mengutamakan interaksi individu dan kolaborasi daripada proses yang kaku[cite: 1162, 1174].
+}
+
+// Soal 30: Bloom - Menganalisis (C4)
+::Q30:: Apa manfaat utama dari "Daily Standup Scrum" dalam Agile Auditing bagi auditor IS? {
+    ~A. Menambah waktu durasi audit secara keseluruhan
+    =B. Memfasilitasi komunikasi real-time dan keterlibatan langsung dengan pelanggan (auditee)
+    ~C. Menghilangkan kebutuhan untuk membuat laporan audit akhir
+    ~D. Mengurangi kompetensi teknis yang dibutuhkan staf audit
+    #### Feedback: Daily standup memungkinkan pelanggan memberikan input langsung dan auditor dapat memberikan pembaruan temuan secara real-time[cite: 1180, 1186].
+}
+
+// Soal 31: Bloom - Mengingat (C1)
+::Q31:: Teknik audit berkelanjutan (Continuous Auditing) yang melibatkan pengambilan "gambar" dari jalur pemrosesan transaksi disebut... {
+    ~A. Audit hooks
+    =B. Snapshots
+    ~C. SCARF
+    ~D. ITF
+    #### Feedback: Snapshots melibatkan pengambilan gambar jalur pemrosesan transaksi dari tahap input hingga output untuk review auditor[cite: 1524, 1527].
+}
+
+// Soal 32: Bloom - Memahami (C2)
+::Q32:: Manakah dari berikut ini yang merupakan tanggung jawab utama manajemen terkait kecurangan (fraud)? {
+    ~A. Mengabaikan indikator fraud jika tidak material
+    ~B. Menyerahkan seluruh tanggung jawab pencegahan fraud kepada auditor eksternal
+    =C. Membangun, mengimplementasikan, dan memelihara sistem kontrol internal untuk deteksi fraud
+    ~D. Memastikan tidak ada kesalahan manual dalam sistem
+    #### Feedback: Manajemen bertanggung jawab utama atas sistem kontrol internal yang memungkinkan pencegahan dan deteksi fraud tepat waktu[cite: 1143, 1144].
+}
+
+// Soal 33: Bloom - Menerapkan (C3)
+::Q33:: Jika seorang auditor IS menemukan indikasi fraud yang signifikan, langkah pertama yang paling tepat adalah... {
+    =A. Mengomunikasikan masalah tersebut kepada komite audit atau otoritas yang tepat secara tepat waktu
+    ~B. Segera memberhentikan staf yang dicurigai tanpa bukti tambahan
+    ~C. Menghapus data terkait agar tidak merusak reputasi perusahaan
+    ~D. Melanjutkan audit seolah-olah tidak terjadi apa-apa
+    #### Feedback: Temuan fraud atau risiko tinggi harus dikomunikasikan segera kepada otoritas yang relevan, seperti komite audit[cite: 1153, 1154].
+}
+
+// Soal 34: Bloom - Menganalisis (C4)
+::Q34:: Dalam penggunaan Artificial Intelligence (AI) untuk audit, risiko "bias" dapat muncul karena... {
+    ~A. Algoritma AI terlalu objektif
+    =B. Pengaruh penilaian manusia dan stereotip dalam desain atau data pelatihan algoritma
+    ~C. AI tidak memerlukan campur tangan manusia sama sekali
+    ~D. Data yang digunakan terlalu lengkap dan akurat
+    #### Feedback: Alat AI yang dibuat manusia membawa risiko bias dari penilaian manusia dan stereotip yang mungkin masuk ke dalam algoritma[cite: 1681].
+}
+
+// Soal 35: Bloom - Memahami (C2)
+::Q35:: Apa peran utama auditor IS dalam penggunaan algoritma audit berbasis AI? {
+    ~A. Membiarkan AI bekerja tanpa interpretasi hasil
+    =B. Mengajukan pertanyaan yang tepat, menggunakan alat yang benar, dan menginterpretasikan hasil
+    ~C. Menjadi ahli matematika yang menulis seluruh kode AI secara manual
+    ~D. Mengasumsikan bahwa output komputer selalu 100% benar
+    #### Feedback: Auditor bertugas untuk bertanya dengan benar, menafsirkan hasil, dan memahami bahwa kesalahan tetap mungkin terjadi meskipun algoritma sudah canggih[cite: 1624].
+}
+
+// Soal 36: Bloom - Mengingat (C1)
+::Q36:: Wawancara akhir (exit interview) dilakukan oleh auditor IS bertujuan untuk... {
+    ~A. Memberikan sanksi langsung kepada auditee yang gagal
+    =B. Mendiskusikan temuan, rekomendasi, dan memastikan fakta dalam laporan sudah benar
+    ~C. Memperpanjang durasi audit agar biaya meningkat
+    ~D. Menyerahkan seluruh kertas kerja kepada auditee
+    #### Feedback: Exit interview bertujuan memastikan fakta sudah benar, material, dan rekomendasi yang diberikan realistis[cite: 1692, 1694].
+}
+
+// Soal 37: Bloom - Memahami (C2)
+::Q37:: Mengapa auditor IS harus memisahkan perannya dengan peran konsultan saat memberikan saran implementasi kontrol? {
+    ~A. Agar pekerjaan audit selesai lebih cepat
+    =B. Untuk menjaga independensi dan objektivitas auditor
+    ~C. Karena auditor dilarang berbicara dengan manajemen
+    ~D. Agar manajemen tidak perlu membayar biaya tambahan
+    #### Feedback: Membantu implementasi secara langsung dapat mengganggu independensi auditor di masa mendatang[cite: 1703].
+}
+
+// Soal 38: Bloom - Menerapkan (C3)
+::Q38:: Laporan audit yang ditujukan kepada komite audit direksi biasanya... {
+    ~A. Mencakup setiap temuan kecil tanpa kecuali
+    =B. Fokus pada temuan yang material dan memiliki signifikansi kontrol bagi organisasi secara keseluruhan
+    ~C. Tidak mencantumkan nama auditor yang bertugas
+    ~D. Dibuat dalam bahasa teknis yang sangat rumit yang hanya dimengerti oleh programmer
+    #### Feedback: Laporan untuk komite audit mungkin tidak menyertakan temuan minor yang hanya penting bagi manajemen lokal[cite: 1738, 1739].
+}
+
+// Soal 39: Bloom - Memahami (C2)
+::Q39:: Siapakah yang secara umum memiliki kepemilikan atas dokumentasi audit (kertas kerja)? {
+    ~A. Staf operasional yang diinterview
+    =B. Entitas atau organisasi yang melakukan audit (auditee/departemen audit)
+    ~C. Masyarakat umum melalui akses terbuka
+    ~D. Vendor hardware perusahaan
+    #### Feedback: Dokumentasi audit umumnya adalah milik auditee (organisasi yang diaudit) dan harus dijaga kerahasiaannya[cite: 1778].
+}
+
+// Soal 40: Bloom - Menganalisis (C4)
+::Q40:: Tindakan tindak lanjut (follow-up activities) dianggap penting karena... {
+    ~A. Menambah beban kerja auditor tanpa manfaat nyata
+    =B. Memastikan bahwa manajemen telah mengambil tindakan korektif yang sesuai atas temuan audit
+    ~C. Menunjukkan kekuasaan auditor atas manajemen
+    ~D. Merupakan syarat untuk mendapatkan bonus tahunan
+    #### Feedback: Auditor tidak efektif jika laporan diterbitkan tetapi tidak ada tindak lanjut untuk memastikan risiko telah dimitigasi[cite: 1802].
+}
+
+// Soal 41: Bloom - Mengingat (C1)
+::Q41:: Manakah dari berikut ini yang termasuk dalam komponen struktur laporan audit IS? {
+    ~A. Daftar belanja perangkat keras auditee
+    =B. Pernyataan kesimpulan dan opini mengenai kecukupan kontrol
+    ~C. Kata pengantar dari kompetitor perusahaan
+    ~D. Salinan seluruh database produksi
+    #### Feedback: Laporan audit biasanya mencakup kesimpulan keseluruhan, opini, dan identifikasi area yang membutuhkan tindakan korektif[cite: 1732, 1735].
+}
+
+// Soal 42: Bloom - Memahami (C2)
+::Q42:: Dalam audit data analytics, validasi data dilakukan untuk memastikan bahwa data tersebut... {
+    ~A. Berasal dari media sosial pribadi karyawan
+    =B. Cukup dan andal untuk melakukan pengujian audit (lengkap dan akurat)
+    ~C. Berukuran sangat kecil agar mudah diunduh
+    ~D. Hanya berisi informasi yang menguntungkan manajemen
+    #### Feedback: Validasi data penting untuk memastikan data yang dianalisis lengkap, akurat, dan sesuai dengan cakupan audit[cite: 1413, 1414].
+}
+
+// Soal 43: Bloom - Menerapkan (C3)
+::Q43:: Penggunaan Generalized Audit Software (GAS) memungkinkan auditor IS untuk... {
+    =A. Membaca dan mengakses data secara langsung dari berbagai platform database secara independen
+    ~B. Memperbaiki bug pada kode program auditee secara otomatis
+    ~C. Mengambil alih tugas manajer TI secara permanen
+    ~D. Membuat laporan keuangan perusahaan dari awal
+    #### Feedback: GAS memberikan cara independen bagi auditor untuk mengakses dan menganalisis data file tanpa bergantung pada sistem aplikasi auditee[cite: 1437, 1438].
+}
+
+// Soal 44: Bloom - Menganalisis (C4)
+::Q44:: Keuntungan utama dari Continuous Auditing dibandingkan dengan audit tradisional (point-in-time) adalah... {
+    ~A. Membutuhkan lebih sedikit pengetahuan teknis
+    =B. Menangkap masalah kontrol internal saat terjadi sehingga mencegah efek negatif yang berkepanjangan
+    ~C. Tidak membutuhkan biaya investasi teknologi
+    ~D. Menghilangkan kebutuhan akan pertimbangan profesional (judgment)
+    #### Feedback: Continuous auditing memiliki keunggulan intrinsik karena menangkap masalah kontrol saat terjadi daripada hanya pada interval tertentu[cite: 1558].
+}
+
+// Soal 45: Bloom - Mengingat (C1)
+::Q45:: Apa yang dimaksud dengan "Audit Hooks" dalam teknik audit berkelanjutan? {
+    ~A. Alat untuk mencuri data rahasia
+    =B. Pemicu (triggers) yang tertanam dalam sistem aplikasi untuk menandai transaksi yang mencurigakan (red flags)
+    ~C. Perangkat keras fisik yang dipasang di server room
+    ~D. Nama lain dari laporan audit final
+    #### Feedback: Audit hooks adalah pemicu yang tertanam untuk memberi sinyal kepada auditor sebelum kesalahan atau penyimpangan menjadi tidak terkendali[cite: 1529].
+}
+
+// Soal 46: Bloom - Memahami (C2)
+::Q46:: "Sentiment Analysis" dalam teknik AI audit digunakan untuk... {
+    ~A. Menghitung jumlah transaksi per menit
+    =B. Mengekstrak teks untuk memahami emosi atau sentimen penulis dalam deliverable audit
+    ~C. Mengukur suhu fisik di ruang data center
+    ~D. Mendeteksi kecepatan jaringan internet
+    #### Feedback: Sentiment analysis dalam AI membantu memahami sentimen penulis dalam dokumen untuk mengidentifikasi risiko atau isu kunci[cite: 1643].
+}
+
+// Soal 47: Bloom - Menganalisis (C4)
+::Q47:: Manakah yang PALING akurat mengenai interpretasi hasil AI/ML oleh auditor? {
+    ~A. Hasil AI harus diterima tanpa pertanyaan karena mesin tidak pernah salah
+    =B. Hasil AI/ML harus selalu diinterpretasikan oleh manusia (auditor) pada titik tertentu
+    ~C. AI hanya boleh digunakan untuk tugas-tugas administratif yang tidak penting
+    ~D. Auditor tidak perlu memvalidasi input data ke dalam sistem AI
+    #### Feedback: Hasil AI/ML tetap memerlukan interpretasi manusia untuk memastikan pengujian menjawab pertanyaan audit yang diajukan[cite: 1653, 1654].
+}
+
+// Soal 48: Bloom - Mengingat (C1)
+::Q48:: Dokumen formal yang memberikan otoritas kepada fungsi audit internal untuk beroperasi disebut... {
+    ~A. Nota dinas
+    =B. Audit Charter (Piagam Audit)
+    ~C. Sertifikat ISO
+    ~D. Pakta integritas karyawan
+    #### Feedback: Piagam audit adalah dokumen yang menetapkan mandat, otoritas, dan tanggung jawab fungsi audit[cite: 392, 401].
+}
+
+// Soal 49: Bloom - Memahami (C2)
+::Q49:: Mengapa auditor IS harus meminta akses "read-only" saat mengambil data produksi untuk CAATs? {
+    ~A. Agar data tidak bisa dibaca oleh orang lain
+    =B. Untuk memastikan integritas data produksi tidak terekspos pada pembaruan yang tidak sah atau manipulasi
+    ~C. Karena auditor tidak memiliki izin untuk mengedit dokumen
+    ~D. Agar ukuran file menjadi lebih kecil
+    #### Feedback: Read-only access melindungi data produksi asli dari perubahan yang tidak disengaja selama proses audit[cite: 1483, 1484].
+}
+
+// Soal 50: Bloom - Menganalisis (C4)
+::Q50:: Dalam audit berbasis risiko, jika auditor menemukan kontrol internal sangat kuat, maka... {
+    ~A. Risiko deteksi akan otomatis menjadi nol
+    =B. Auditor dapat mempertimbangkan untuk menurunkan tingkat koefisien kepercayaan (confidence coefficient) atau mengurangi ukuran sampel
+    ~C. Auditor harus tetap melakukan pengujian populasi 100%
+    ~D. Audit harus segera dihentikan karena tidak ada risiko
+    #### Feedback: Jika kontrol internal diketahui kuat, auditor dapat menyesuaikan koefisien kepercayaan dalam statistik sampling[cite: 1255].
+}
+// Soal 51: Bloom - Memahami (C2)
+::Q51:: Apa perbedaan utama antara standar (standards) dan panduan (guidelines) dalam kerangka kerja ISACA? {
+    ~A. Standar bersifat opsional, panduan bersifat mandatori
+    =B. Standar mendefinisikan persyaratan wajib, panduan memberikan bantuan dalam penerapan standar [cite: 348, 351]
+    ~C. Standar hanya untuk auditor eksternal, panduan untuk auditor internal [cite: 343, 345]
+    ~D. Standar tidak memerlukan pertimbangan profesional, panduan memerlukannya [cite: 352]
+    #### Feedback: Standards adalah persyaratan mandatori bagi audit dan pelaporan IS, sedangkan Guidelines memberikan arahan cara mencapainya[cite: 348, 351].
+}
+
+// Soal 52: Bloom - Mengingat (C1)
+::Q52:: Manakah dari kategori standar ISACA yang berkaitan dengan etika, independensi, dan objektivitas auditor? {
+    =A. General Standards [cite: 355, 356]
+    ~B. Performance Standards [cite: 357]
+    ~C. Reporting Standards [cite: 359]
+    ~D. Technical Standards [cite: 355]
+    #### Feedback: General Standards memberikan prinsip panduan mengenai etika, independensi, objektivitas, dan kompetensi auditor[cite: 356].
+}
+
+// Soal 53: Bloom - Menerapkan (C3)
+::Q53:: Berdasarkan Kode Etik Profesional ISACA, apa yang harus dilakukan auditor jika menemukan fakta signifikan yang dapat mendistorsi laporan hasil kerja? {
+    ~A. Menyembunyikannya untuk menjaga reputasi auditee [cite: 374]
+    ~B. Menggunakannya untuk keuntungan pribadi [cite: 375]
+    =C. Mengungkapkan semua fakta signifikan tersebut kepada pihak yang tepat [cite: 377]
+    ~D. Menunggu hingga auditee memperbaikinya sebelum melapor [cite: 377]
+    #### Feedback: Kode Etik mewajibkan pengungkapan fakta signifikan yang jika tidak diungkapkan dapat mendistorsi pelaporan hasil[cite: 377].
+}
+
+// Soal 54: Bloom - Memahami (C2)
+::Q54:: Apa perbedaan antara Piagam Audit (Audit Charter) dan Surat Penugasan (Engagement Letter)? {
+    ~A. Piagam Audit fokus pada satu audit saja, Surat Penugasan mencakup seluruh entitas [cite: 402]
+    =B. Piagam Audit mencakup seluruh cakupan aktivitas audit entitas, Surat Penugasan fokus pada latihan audit tertentu [cite: 402]
+    ~C. Piagam Audit dibuat oleh auditor eksternal, Surat Penugasan oleh internal [cite: 401, 403]
+    ~D. Piagam Audit bersifat rahasia, Surat Penugasan bersifat publik [cite: 402]
+    #### Feedback: Piagam Audit adalah dokumen tingkat tinggi untuk seluruh fungsi audit, sementara Surat Penugasan spesifik untuk satu proyek audit[cite: 402].
+}
+
+// Soal 55: Bloom - Menganalisis (C4)
+::Q55:: Dalam konteks outsourcing fungsi audit IS ke penyedia eksternal, manakah pernyataan yang PALING tepat mengenai tanggung jawab profesional? {
+    ~A. Tanggung jawab profesional sepenuhnya beralih ke penyedia eksternal [cite: 447]
+    ~B. Auditor internal tidak perlu lagi memantau pekerjaan tersebut [cite: 446]
+    =C. Tanggung jawab profesional tidak selalu didelegasikan meskipun pekerjaan didelegasikan [cite: 447]
+    ~D. Independensi tidak lagi menjadi isu karena dikerjakan pihak ketiga [cite: 435]
+    #### Feedback: Meskipun pekerjaan audit didelegasikan ke penyedia eksternal, tanggung jawab profesional tetap berada pada entitas yang mempekerjakan mereka[cite: 447, 448].
+}
+
+// Soal 56: Bloom - Memahami (C2)
+::Q56:: Apa perbedaan antara audit IS dan pengkajian kesiapan (readiness assessment)? {
+    ~A. Audit fokus pada desain, pengkajian fokus pada efektivitas [cite: 489]
+    =B. Audit memberikan tingkat jaminan lebih tinggi, pengkajian fokus pada desain kontrol sebelum audit formal [cite: 456, 489]
+    ~C. Audit bersifat kolaboratif, pengkajian bersifat inspeksi formal [cite: 455, 488]
+    ~D. Tidak ada perbedaan fungsional antara keduanya [cite: 456]
+    #### Feedback: Readiness assessment fokus pada desain kontrol dan memberikan item tindakan untuk remediasi sebelum dilakukan audit formal yang memberikan jaminan lebih tinggi[cite: 489, 456].
+}
+
+// Soal 57: Bloom - Menerapkan (C3)
+::Q57:: Seorang manajer bisnis mengusulkan penggantian kontrol preventif dengan kontrol detektif untuk meningkatkan produktivitas. Sebagai fasilitator CSA, auditor IS seharusnya... {
+    ~A. Langsung menyetujui usulan tersebut tanpa evaluasi [cite: 540]
+    ~B. Menolak usulan karena produktivitas bukan urusan auditor [cite: 541]
+    =C. Menjelaskan risiko yang terkait dengan perubahan kontrol tersebut [cite: 542]
+    ~D. Mengambil alih keputusan akhir dari manajer bisnis [cite: 539]
+    #### Feedback: Dalam peran fasilitator CSA, auditor memberikan wawasan tentang tujuan kontrol berdasarkan risiko sehingga manajer memahami dampak perubahan tersebut[cite: 540, 542].
+}
+
+// Soal 58: Bloom - Mengingat (C1)
+::Q58:: "Audit Universe" dalam perencanaan audit berbasis risiko didefinisikan sebagai... {
+    ~A. Daftar seluruh auditor yang tersedia di dunia [cite: 579]
+    =B. Kumpulan seluruh proses yang mewakili blueprint bisnis perusahaan untuk dipertimbangkan dalam audit [cite: 579, 580]
+    ~C. Hanya sistem IT yang paling canggih di perusahaan [cite: 579]
+    ~D. Dokumen yang berisi hasil audit sepuluh tahun terakhir [cite: 580]
+    #### Feedback: Audit universe mencakup semua proses relevan yang dapat dipertimbangkan untuk diaudit[cite: 579, 580].
+}
+
+// Soal 59: Bloom - Memahami (C2)
+::Q59:: Mengapa faktor reputasi sering dianggap sebagai kriteria risiko subjektif dalam penilaian risiko? {
+    ~A. Karena tidak memiliki dampak finansial nyata [cite: 583]
+    =B. Karena penentuan jangka waktu pemulihan sering bergantung pada penilaian pemilik proses bisnis [cite: 585, 590]
+    ~C. Karena reputasi tidak dapat diukur dengan waktu [cite: 587, 588]
+    ~D. Karena auditor dilarang menilai hal-hal non-teknis [cite: 585]
+    #### Feedback: Meskipun kriteria waktu (misal: 6 bulan) objektif, penentuan apakah pemulihan memakan waktu tersebut bersifat subjektif berdasarkan input pemilik proses[cite: 590].
+}
+
+// Soal 60: Bloom - Menganalisis (C4)
+::Q60:: Jika sumber daya audit terbatas dan tidak cukup untuk menjalankan seluruh rencana audit ideal, apa langkah terbaik auditor? {
+    ~A. Mengurangi kualitas setiap audit agar semua bisa selesai [cite: 594]
+    =B. Mendemonstrasikan kesenjangan sumber daya dan risiko yang diterima manajemen jika audit tidak dilakukan [cite: 595]
+    ~C. Melakukan audit secara acak tanpa mempertimbangkan risiko [cite: 593]
+    ~D. Meminta auditee untuk melakukan audit sendiri [cite: 595]
+    #### Feedback: Analisis ini membantu fungsi audit menunjukkan risiko yang diterima organisasi jika sumber daya tidak ditambah untuk mencakup area berisiko tinggi[cite: 595].
+}
+
+// Soal 61: Bloom - Memahami (C2)
+::Q61:: Apa yang dimaksud dengan "Materialitas" dalam audit IS? {
+    ~A. Biaya fisik dari perangkat keras komputer [cite: 723]
+    =B. Signifikansi relatif atau kepentingan suatu hal dalam konteks perusahaan secara keseluruhan [cite: 724]
+    ~C. Jumlah sampel yang diambil dari populasi [cite: 727]
+    ~D. Kecepatan sistem dalam memproses transaksi [cite: 723]
+    #### Feedback: Materialitas mengacu pada pentingnya sepotong informasi terkait dampaknya terhadap berfungsinya entitas yang diaudit[cite: 723, 724].
+}
+
+// Soal 62: Bloom - Mengingat (C1)
+::Q62:: Risiko bahwa kesalahan material ada tetapi tidak akan dicegah atau dideteksi tepat waktu oleh sistem kontrol internal organisasi disebut... {
+    ~A. Inherent Risk [cite: 710]
+    =B. Control Risk [cite: 712]
+    ~C. Detection Risk [cite: 715]
+    ~D. Audit Risk [cite: 706]
+    #### Feedback: Control risk adalah risiko kegagalan sistem kontrol internal dalam mencegah atau mendeteksi kesalahan secara tepat waktu[cite: 712].
+}
+
+// Soal 63: Bloom - Memahami (C2)
+::Q63:: Manakah pernyataan yang benar mengenai tanggung jawab penilaian risiko (risk assessment) dalam organisasi? {
+    ~A. Auditor IS bertanggung jawab penuh atas seluruh penilaian risiko organisasi [cite: 739]
+    =B. Manajemen TI bertanggung jawab untuk melakukan penilaian risiko [cite: 739, 741]
+    ~C. Penilaian risiko hanya dilakukan saat terjadi insiden keamanan [cite: 737]
+    ~D. Auditor tidak boleh membantu manajemen dalam upaya penilaian risiko [cite: 740]
+    #### Feedback: Meskipun auditor dapat membantu jika keahlian tidak tersedia, manajemen tetap bertanggung jawab penuh atas proses penilaian risiko[cite: 740, 741].
+}
+
+// Soal 64: Bloom - Menerapkan (C3)
+::Q64:: Seorang auditor ingin memastikan bahwa setiap input data ke sistem divalidasi dan tidak berdampak negatif pada pemrosesan. Ini merupakan bagian dari kontrol terhadap... {
+    ~A. Safeguarding assets [cite: 818]
+    =B. Integrity of application systems (Validation of input) [cite: 821, 824]
+    ~C. Efficiency of operations [cite: 830]
+    ~D. Business Continuity Planning [cite: 831]
+    #### Feedback: Validasi input memastikan setiap data yang masuk benar dan tidak merusak pemrosesan transaksi selanjutnya[cite: 824].
+}
+
+// Soal 65: Bloom - Mengingat (C1)
+::Q65:: Kontrol yang dipasang untuk membatasi akses secara fisik ke fasilitas atau perangkat keras dikategorikan sebagai... {
+    ~A. Managerial controls [cite: 840]
+    ~B. Technical controls [cite: 840]
+    =C. Physical controls [cite: 840]
+    ~D. Logical controls [cite: 840]
+    #### Feedback: Physical controls mencakup alat pembatas fisik seperti badge akses, kunci, dan CCTV[cite: 840].
+}
+
+// Soal 66: Bloom - Menganalisis (C4)
+::Q66:: Mengapa implementasi firewall (kontrol teknis) tetap memerlukan kontrol manajerial/administratif agar efektif? {
+    ~A. Karena firewall tidak bisa bekerja secara otomatis [cite: 841]
+    =B. Karena diperlukan pelatihan staf, prosedur konfigurasi, dan monitoring rutin [cite: 844]
+    ~C. Agar firewall bisa mematikan listrik saat terjadi serangan [cite: 842]
+    ~D. Untuk mengurangi biaya pembelian firewall [cite: 844]
+    #### Feedback: Tanpa kontrol manajerial seperti pelatihan dan monitoring, kontrol teknis dapat memberikan rasa aman palsu namun tidak efektif[cite: 845].
+}
+
+// Soal 67: Bloom - Memahami (C2)
+::Q67:: Apa risiko utama yang terkait dengan sistem Electronic Data Interchange (EDI)? {
+    ~A. SQL Injection [cite: 874]
+    =B. Data yang dikirim berisiko dicegat dan dimanipulasi [cite: 874]
+    ~C. Bias dalam algoritma keputusan [cite: 874]
+    ~D. Kerusakan fisik pada server SCADA [cite: 874]
+    #### Feedback: EDI menggantikan pertukaran dokumen kertas, sehingga risiko utamanya adalah intersepsi dan manipulasi data yang ditransmisikan[cite: 874].
+}
+
+// Soal 68: Bloom - Mengingat (C1)
+::Q68:: Kontrol seperti enkripsi dan autentikasi pengguna yang menghambat upaya pelanggaran kebijakan keamanan disebut... {
+    =A. Preventive controls [cite: 890]
+    ~B. Deterrent controls [cite: 890]
+    ~C. Detective controls [cite: 890]
+    ~D. Corrective controls [cite: 890]
+    #### Feedback: Preventive controls bekerja dengan menghambat atau menghalangi percobaan pelanggaran keamanan[cite: 890].
+}
+
+// Soal 69: Bloom - Menerapkan (C3)
+::Q69:: Banner peringatan pada layar login atau kamera keamanan diklasifikasikan sebagai kontrol... {
+    ~A. Preventive [cite: 890]
+    =B. Deterrent [cite: 890]
+    ~C. Detective [cite: 890]
+    ~D. Compensating [cite: 890]
+    #### Feedback: Deterrent controls memberikan peringatan untuk menghalangi niat pelanggaran baik sengaja maupun tidak[cite: 890].
+}
+
+// Soal 70: Bloom - Memahami (C2)
+::Q70:: Apa syarat utama sebuah "Compensating Control" dapat diterima? {
+    ~A. Biayanya harus lebih murah dari kontrol baseline [cite: 963]
+    =B. Harus mencapai hasil yang sama dengan kontrol yang tidak berperforma [cite: 964, 965]
+    ~C. Harus selalu berupa kontrol teknis [cite: 968]
+    ~D. Tidak perlu didokumentasikan jika bersifat sementara [cite: 981]
+    #### Feedback: Kontrol kompensasi harus mampu memberikan hasil mitigasi risiko yang setara dengan kontrol asli yang tidak dapat diterapkan[cite: 964, 965].
+}
+
+// Soal 71: Bloom - Menganalisis (C4)
+::Q71:: Dalam Agile Auditing, fase perencanaan, pekerjaan lapangan, dan pelaporan digabungkan menjadi satu kesatuan. Apa dampak positifnya? {
+    ~A. Auditor tidak perlu lagi meminta persetujuan manajemen [cite: 1183]
+    =B. Menghindari waktu tunggu yang lama (long lead times) antar fase audit [cite: 1177]
+    ~C. Auditor bisa bekerja tanpa batasan waktu [cite: 1176]
+    ~D. Laporan audit menjadi lebih panjang dan detail [cite: 1166]
+    #### Feedback: Integrasi fase ini membuat audit lebih lincah dan mengurangi penundaan yang biasanya terjadi pada model tradisional[cite: 1177].
+}
+
+// Soal 72: Bloom - Memahami (C2)
+::Q72:: Bagaimana Agile Auditing memenuhi standar "Proficiency" (Kecakapan) ISACA? {
+    ~A. Dengan mengurangi jumlah staf audit [cite: 1195]
+    =B. Melalui scrum harian dan siklus sprint yang meningkatkan pengembangan staf yunior dan senior [cite: 1195]
+    ~C. Dengan membatasi kolaborasi dengan pelanggan [cite: 1195]
+    ~D. Hanya dengan menggunakan alat otomatis tanpa pelatihan [cite: 1195]
+    #### Feedback: Kolaborasi intensif dan siklus sprint membantu staf belajar lebih cepat tentang bisnis dan teknik audit[cite: 1195].
+}
+
+// Soal 73: Bloom - Mengingat (C1)
+::Q73:: Pengujian yang dilakukan untuk memastikan akurasi saldo laporan keuangan atau data laporan disebut... {
+    ~A. Compliance testing [cite: 1206]
+    =B. Substantive testing [cite: 1207, 1213]
+    ~C. Penetration testing [cite: 1454]
+    ~D. Vulnerability assessment [cite: 1454]
+    #### Feedback: Substantive testing membuktikan integritas pemrosesan aktual dan validitas transaksi/saldo[cite: 1213, 1214].
+}
+
+// Soal 74: Bloom - Menganalisis (C4)
+::Q74:: Jika pengujian kepatuhan (compliance testing) menunjukkan kontrol internal yang memadai, apa dampaknya terhadap pengujian substantif? {
+    ~A. Pengujian substantif harus tetap dilakukan secara maksimal [cite: 1217]
+    =B. Meminimalkan prosedur substantif dapat dibenarkan [cite: 1218]
+    ~C. Pengujian substantif tidak boleh dilakukan sama sekali [cite: 1219]
+    ~D. Auditor harus mengulang pengujian kepatuhan [cite: 1218]
+    #### Feedback: Terdapat korelasi langsung di mana kontrol internal yang kuat memungkinkan pengurangan jumlah pengujian substantif[cite: 1217, 1218].
+}
+
+// Soal 75: Bloom - Memahami (C2)
+::Q75:: Apa tujuan utama dari "Stop-or-go Sampling"? {
+    ~A. Mencari kecurangan secara mendalam [cite: 1266]
+    =B. Mencegah pengambilan sampel berlebihan dengan menghentikan tes sedini mungkin jika sedikit kesalahan ditemukan [cite: 1262]
+    ~C. Membagi populasi ke dalam kelompok-kelompok kecil [cite: 1272]
+    ~D. Menentukan nilai moneter total populasi [cite: 1269]
+    #### Feedback: Teknik ini digunakan saat auditor percaya hanya sedikit kesalahan yang akan ditemukan, sehingga menghemat waktu sampling[cite: 1263, 1265].
+// Soal 76: Bloom - Mengingat (C1)
+::Q76:: Dalam pengumpulan bukti audit, kriteria "Sufficient" (Cukup) merujuk pada... {
+    ~A. Kualitas dan relevansi bukti
+    =B. Kuantitas bukti yang dikumpulkan
+    ~C. Kecepatan dalam mendapatkan bukti
+    ~D. Biaya yang dikeluarkan untuk bukti
+    #### Feedback: IFAC mendefinisikan 'appropriate' sebagai kualitas dan 'sufficient' sebagai kuantitas bukti[cite: 1329].
+
+// Soal 77: Bloom - Memahami (C2)
+::Q77:: Mengapa teknik "Reperformance" dianggap memberikan bukti yang lebih baik dibandingkan observasi atau tanya jawab? {
+    ~A. Karena lebih murah untuk dilakukan
+    =B. Karena melibatkan pelaksanaan aktual dari kontrol secara real-time untuk memastikan efektivitasnya
+    ~C. Karena tidak memerlukan kompetensi teknis dari auditor
+    ~D. Karena manajemen lebih menyukai teknik ini
+    #### Feedback: Reperformance memberikan jaminan lebih tinggi karena auditor melakukan pengujian kontrol secara langsung[cite: 1365, 1368].
+
+// Soal 78: Bloom - Menerapkan (C3)
+::Q78:: Auditor ingin memastikan bahwa hanya personel yang berwenang yang melakukan fungsi tertentu sesuai dengan hak akses logis mereka. Teknik terbaik yang digunakan adalah... {
+    ~A. Membaca manual prosedur
+    =B. Melakukan observasi terhadap personel saat bertugas dan membandingkannya dengan hak akses
+    ~C. Mengirimkan kuesioner kepada seluruh staf
+    ~D. Melakukan wawancara dengan CEO
+    #### Feedback: Observasi memungkinkan auditor menyaksikan bagaimana kebijakan dipraktikkan dan membandingkannya dengan hak akses logis[cite: 1389, 1391].
+
+// Soal 79: Bloom - Menganalisis (C4)
+::Q79:: Apa risiko utama yang harus dipertimbangkan auditor saat menggunakan data dari sistem dinamis seperti spreadsheet untuk bukti audit? {
+    ~A. Data tersebut terlalu sulit dibaca
+    =B. Bukti mungkin tidak dapat diambil kembali setelah periode tertentu jika perubahan file tidak dikontrol atau di-backup
+    ~C. Spreadsheet tidak bisa digunakan sebagai bukti audit legal
+    ~D. Spreadsheet selalu memiliki kesalahan rumus
+    #### Feedback: Timing bukti sangat krusial; pada sistem dinamis, data bisa hilang atau berubah jika tidak ada kontrol perubahan yang ketat[cite: 1322, 1324].
+
+// Soal 80: Bloom - Mengingat (C1)
+::Q80:: Manakah dari berikut ini yang merupakan kegunaan utama "Data Analytics" bagi auditor IS pada fase perencanaan? {
+    ~A. Menulis laporan akhir secara otomatis
+    =B. Melakukan penilaian risiko (risk assessment) untuk menentukan fokus audit
+    ~C. Menghapus log sistem yang tidak perlu
+    ~D. Mengganti kebutuhan akan piagam audit
+    #### Feedback: Data analytics dapat digunakan untuk melakukan penilaian risiko pada fase perencanaan audit[cite: 1410, 1421].
+
+// Soal 81: Bloom - Memahami (C2)
+::Q81:: Apa tujuan dari melakukan rekonsiliasi data detail ke laporan total kontrol saat memvalidasi data untuk analytics? {
+    ~A. Untuk mengubah isi data agar sesuai keinginan auditor
+    =B. Untuk memastikan bahwa data yang diekstrak sudah lengkap dan akurat
+    ~C. Untuk mengurangi jumlah sampel yang harus diuji
+    ~D. Untuk menyembunyikan kesalahan dalam sistem
+    #### Feedback: Rekonsiliasi adalah bagian dari validasi untuk memastikan data cukup dan andal sebelum pengujian dilakukan[cite: 1413, 1414].
+
+// Soal 82: Bloom - Menerapkan (C3)
+::Q82:: Auditor ingin mendeteksi "tailgating" pada akses fisik ke ruang server. Data analytics mana yang paling efektif? {
+    ~A. Membandingkan daftar gaji dengan daftar akses
+    =B. Mencocokkan catatan masuk (ingress) dengan catatan keluar (egress) pada log keamanan fisik
+    ~C. Mereview kebijakan keamanan fisik tahun lalu
+    ~D. Menghitung jumlah kamera CCTV yang rusak
+    #### Feedback: Mencocokkan catatan masuk dan keluar dapat membantu mengidentifikasi anomali seperti tailgating[cite: 1424].
+
+// Soal 83: Bloom - Mengingat (C1)
+::Q83:: Teknik audit berkelanjutan yang menggunakan "dummy entities" yang dimasukkan ke dalam file produksi auditee disebut... {
+    ~A. Snapshots
+    =B. Audit Hooks
+    =C. Integrated Test Facility (ITF)
+    ~D. SCARF
+    #### Feedback: ITF menggunakan entitas dummy untuk memproses transaksi uji bersama transaksi live tanpa mengganggu operasional normal[cite: 1530].
+
+// Soal 84: Bloom - Menganalisis (C4)
+::Q84:: Apa kelemahan utama dari penggunaan teknik "Continuous Auditing" secara penuh? {
+    ~A. Tidak bisa mendeteksi fraud sama sekali
+    =B. Potensi adanya "false negatives" dan "false positives" dalam laporan yang dihasilkan
+    ~C. Membutuhkan waktu perencanaan yang lebih lama dari audit tradisional
+    ~D. Hanya bisa digunakan pada sistem manual
+    #### Feedback: Mekanisme harus dipasang untuk mengeliminasi false negatives/positives agar laporan tetap dipercaya oleh pemangku kepentingan[cite: 1564].
+
+// Soal 85: Bloom - Memahami (C2)
+::Q85:: Dalam AI audit, apa fungsi dari "Text Summarization"? {
+    ~A. Menghapus seluruh dokumen audit
+    =B. Menghasilkan ringkasan bahasa alami dari kumpulan dokumen besar untuk mempercepat inferensi
+    ~C. Mengubah angka menjadi teks secara acak
+    ~D. Mendeteksi lokasi fisik auditor
+    #### Feedback: Text summarization membantu menghasilkan observasi dan ringkasan dari kebijakan atau deliverables yang panjang[cite: 1643].
+
+// Soal 86: Bloom - Menganalisis (C4)
+::Q86:: Mengapa "Machine Learning" (ML) dapat membantu menurunkan risiko audit? {
+    ~A. Karena ML tidak memerlukan data input
+    =B. Karena kemampuan untuk meningkatkan ukuran sampel audit dan memberikan lebih banyak waktu bagi auditor untuk menganalisis hasil
+    ~C. Karena ML selalu memberikan jawaban yang 100% benar tanpa perlu dicek lagi
+    ~D. Karena ML bisa bekerja tanpa pengawasan manusia
+    #### Feedback: Efisiensi dan kemampuan analisis data skala besar dari ML membantu mengurangi risiko deteksi[cite: 1569, 1571].
+
+// Soal 87: Bloom - Mengingat (C1)
+::Q87:: Jenis audit khusus yang dirancang untuk mengumpulkan dan melestarikan bukti guna ditinjau oleh penegak hukum disebut... {
+    ~A. Compliance audit
+    =B. Forensic audit
+    ~C. Administrative audit
+    ~D. Operational audit
+    #### Feedback: Tujuan utama forensic audit adalah pengembangan bukti untuk review oleh otoritas hukum dan peradilan[cite: 482, 483].
+
+// Soal 88: Bloom - Memahami (C2)
+::Q88:: Apa yang dimaksud dengan "Computer Forensic Audit"? {
+    ~A. Audit untuk menghitung jumlah komputer di kantor
+    =B. Investigasi yang mencakup analisis perangkat elektronik dengan niat mengumpulkan dan menjaga bukti
+    ~C. Audit untuk mengecek tagihan pembelian laptop
+    ~D. Teknik untuk memperbaiki komputer yang rusak
+    #### Feedback: Computer forensic audit berfokus pada analisis perangkat digital untuk menjaga integritas bukti[cite: 484].
+
+// Soal 89: Bloom - Menerapkan (C3)
+::Q89:: Saat menyusun laporan audit, auditor menemukan temuan kecil yang tidak material bagi manajemen senior. Langkah terbaik adalah... {
+    ~A. Tetap memasukkannya ke dalam laporan utama untuk komite audit
+    =B. Menyampaikannya kepada manajemen lokal melalui memorandum terpisah
+    ~C. Menghapus temuan tersebut sepenuhnya dan tidak mendokumentasikannya
+    ~D. Memaksa manajemen senior untuk membaca setiap detail temuan
+    #### Feedback: Temuan minor dapat disajikan dalam format alternatif seperti memorandum kepada manajemen tingkat bawah[cite: 1743, 1800].
+
+// Soal 90: Bloom - Menganalisis (C4)
+::Q90:: Bagaimana auditor harus menangani situasi di mana auditee tidak setuju dengan temuan audit? {
+    ~A. Menghapus temuan tersebut agar tidak terjadi konflik
+    =B. Menjelaskan signifikansi temuan, risiko, dan dampak jika tidak dilakukan koreksi
+    ~C. Mengancam auditee agar setuju
+    ~D. Mengabaikan keberatan auditee dan langsung lapor ke media
+    #### Feedback: Auditor harus berdiskusi untuk mencapai kesepakatan, namun tetap menjelaskan risiko dari kontrol yang lemah[cite: 1700].
+
+// Soal 91: Bloom - Mengingat (C1)
+::Q91:: Manakah dari berikut ini yang merupakan bagian dari fase "Reporting" dalam proses audit? {
+    ~A. Menentukan subjek audit
+    ~B. Mengakuisisi data sistem
+    =C. Mengeluarkan laporan final dan melakukan tindak lanjut (follow-up)
+    ~D. Merancang skrip pengujian
+    #### Feedback: Fase pelaporan mencakup pembuatan draf, penerbitan laporan, dan aktivitas tindak lanjut[cite: 1068, 1072].
+
+// Soal 92: Bloom - Memahami (C2)
+::Q92:: Apa fungsi utama dari "Audit Program"? {
+    ~A. Sebagai daftar absensi auditor
+    =B. Sebagai instruksi langkah-demi-langkah prosedur audit yang dapat diulang dan didokumentasikan
+    ~C. Untuk menentukan gaji auditor
+    ~D. Sebagai pengganti piagam audit
+    #### Feedback: Program audit memastikan prosedur terdokumentasi, berurutan, dan dapat diulang oleh profesional lain[cite: 1097, 1099, 1100].
+
+// Soal 93: Bloom - Menganalisis (C4)
+::Q93:: Dalam "Agile Auditing", apa yang dimaksud dengan "Sprint Retrospective"? {
+    ~A. Waktu istirahat bagi auditor
+    =B. Alat analisis tim audit untuk mengevaluasi individu, interaksi, dan proses pada sprint terakhir
+    ~C. Sesi untuk memarahi auditee yang tidak kooperatif
+    ~D. Nama lain dari laporan audit tahunan
+    #### Feedback: Retrospective digunakan untuk meningkatkan proses audit pada iterasi berikutnya berdasarkan pengalaman sprint sebelumnya[cite: 1199].
+
+// Soal 94: Bloom - Memahami (C2)
+::Q94:: Manakah yang benar mengenai "Agile Audit Plan" dibandingkan rencana audit tradisional? {
+    ~A. Agile audit plan hanya ditinjau setahun sekali
+    =B. Agile audit plan ditinjau lebih sering (misal: setiap kuartal) karena pendekatan iteratif
+    ~C. Agile audit plan tidak memerlukan persetujuan manajemen
+    ~D. Tradisional audit plan lebih fleksibel daripada Agile
+    #### Feedback: Rencana audit Agile diperbarui lebih sering karena kecepatan dan sifat iteratifnya[cite: 1188, 1190].
+
+// Soal 95: Bloom - Menerapkan (C3)
+::Q95:: Seorang auditor menggunakan perangkat lunak khusus untuk memindai kerentanan pada sistem operasi. Tindakan ini termasuk dalam kategori... {
+    ~A. Administrative audit
+    =B. Compliance testing of IS general controls (Technical Audit)
+    ~C. Financial audit
+    ~D. Quality assurance review
+    #### Feedback: Pemindaian kerentanan adalah bagian dari pengujian teknis terhadap kontrol umum sistem informasi[cite: 1454].
+
+// Soal 96: Bloom - Mengingat (C1)
+::Q96:: Standar ISACA nomor berapa yang secara spesifik mengatur tentang "Reporting" (Pelaporan)? {
+    ~A. 1001
+    ~B. 1201
+    =C. 1401
+    ~D. 2001
+    #### Feedback: Standar 1401 adalah standar yang mengatur tentang pelaporan hasil audit[cite: 1731].
+
+// Soal 97: Bloom - Memahami (C2)
+::Q97:: "Audit Documentation" (Kertas Kerja) adalah milik dari... {
+    ~A. Pemerintah
+    =B. Auditee (dan harus dijaga kerahasiaannya)
+    ~C. Auditor secara pribadi
+    ~D. Publik secara bebas
+    #### Feedback: Dokumentasi audit adalah properti auditee dan hanya boleh diakses oleh personel yang berwenang[cite: 1778].
+
+// Soal 98: Bloom - Menganalisis (C4)
+::Q98:: Apa kriteria utama yang digunakan untuk memutuskan temuan mana yang harus masuk ke laporan utama? {
+    ~A. Panjang kalimat temuan tersebut
+    ~B. Keinginan auditee untuk menyembunyikannya
+    =C. Materialitas dan signifikansi dampak risiko bagi organisasi
+    ~D. Urutan abjad temuan
+    #### Feedback: Materialitas adalah isu kunci dalam memutuskan temuan mana yang dibawa ke laporan audit berdasarkan dampaknya[cite: 1793, 1794].
+
+// Soal 99: Bloom - Memahami (C2)
+::Q99:: Manakah yang membedakan "Examination" (Pemeriksaan) dengan "Review" (Tinjauan)? {
+    ~A. Review lebih mendalam daripada pemeriksaan
+    =B. Examination memerlukan bukti yang lebih kuat melalui pengujian audit untuk merumuskan opini
+    ~C. Review selalu menghasilkan opini formal
+    ~D. Keduanya identik dalam hal jaminan (assurance) yang diberikan
+    #### Feedback: Examination atau audit memerlukan pengujian yang jauh lebih prevalen untuk memberikan tingkat jaminan yang lebih tinggi[cite: 1818, 1819].
+
+// Soal 100: Bloom - Mengingat (C1)
+::Q100:: Berapa persentase bobot Domain 1 (Information System Auditing Process) dalam ujian CISA? {
+    ~A. 12 persen
+    =B. 18 persen
+    ~C. 26 persen
+    ~D. 50 persen
+    #### Feedback: Domain 1 mewakili 18 persen dari ujian CISA, atau sekitar 27 pertanyaan[cite: 138].
